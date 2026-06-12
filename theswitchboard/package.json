@@ -1,0 +1,13 @@
+{
+  "name": "the-switchboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Switchboard — AI electrical solutions advisory for the Irish trade",
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
